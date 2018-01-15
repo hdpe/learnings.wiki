@@ -2,6 +2,10 @@ Welcome to the learnings wiki!
 
 # learnings
 
+## HTML ##
+
+Scripts with `defer` are executed in document order.
+
 ## nginx Optimisation
 
 max concurrent requests:
