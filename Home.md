@@ -22,7 +22,7 @@ System open file descriptors limit must well exceed this: each connection plus e
 worker_rlimit_nofile 8192;
 ```
 
-Note this lives in *main (top-level) context* (can't define in nginx/conf.d/... files).
+Note this lives in *main* (top-level) context (can't define in nginx/conf.d/... files).
 
 SE Linux boolean reqd to support `worker_rlimit_nofile`:
 
@@ -32,4 +32,4 @@ setsebool -P httpd_setrlimit 1
 
 ## Spring MVC ##
 
-To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsConfig`.
+To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsAdapter`.
