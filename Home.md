@@ -29,6 +29,13 @@ SE Linux boolean reqd to support `worker_rlimit_nofile`:
 ```
 setsebool -P httpd_setrlimit 1
 ```
+## Node ##
+
+`nodemon` is a great tool for adding watches to npm scripts:
+
+* `-w` is working directory to watch
+* `-e` is file extension to watch for and is *required* (at least in 1.14.11 on Ubuntu) for it to work
+* `-x` is command to execute on fs change
 
 ## Spring MVC ##
 
