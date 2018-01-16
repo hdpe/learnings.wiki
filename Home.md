@@ -8,15 +8,15 @@ Scripts with `defer` are executed in document order.
 
 ## nginx Optimisation
 
-max concurrent requests:
+Max concurrent requests is a function of `worker_connections` - a connection is required for e.g. each client, and each connection with proxied server.
 
 ```
 events {
-  worker_connections x;
+  worker_connections 2048;
 }
 ```
 
-must exceed file descriptor limit (*3? File required for each client, each proxy_pass, each local port); can set with:
+System open file descriptors limit must well exceed this: each connection plus each open e.g. static resource needs an open file:
 
 ```
 worker_rlimit_nofile 8192;
