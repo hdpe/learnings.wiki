@@ -29,3 +29,7 @@ SE Linux boolean reqd to support `worker_rlimit_nofile`:
 ```
 setsebool -P httpd_setrlimit 1
 ```
+
+## Spring MVC ##
+
+To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsConfig`.
