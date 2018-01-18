@@ -8,7 +8,10 @@ Options you actually use:
 
 * `-s`
 * `-v`
-* `-I` (HEAD)
+* `-i` - output response headers
+* `-I` - HEAD
+* `-H` - request header line
+* `--cookie` (`-b`) - either `key=value` or filename
 * `--noproxy host1,...`
 
 ## HTML ##
@@ -45,6 +48,11 @@ setsebool -P httpd_setrlimit 1
 * `-w` is working directory to watch
 * `-e` is file extension to watch for and is *required* (at least in 1.14.11 on Ubuntu) for it to work
 * `-x` is command to execute on fs change
+
+## Spring Boot Actuator ##
+
+* `GET /loggers/me.hdpe.logger` - `{"configuredLevel":null,"effectiveLevel":"INFO"}`
+* `POST /loggers/me.hdpe.logger` `{"configuredLevel":"TRACE"}`
 
 ## Spring MVC ##
 
