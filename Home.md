@@ -2,6 +2,15 @@ Welcome to the learnings wiki!
 
 # learnings
 
+## curl ##
+
+Options you actually use:
+
+* `-s`
+* `-v`
+* `-I` (HEAD)
+* `--noproxy host1,...`
+
 ## HTML ##
 
 Scripts with `defer` are executed in document order.
