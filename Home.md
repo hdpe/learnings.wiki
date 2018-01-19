@@ -11,6 +11,8 @@ Options you actually use:
 * `-i` - output response headers
 * `-I` - HEAD
 * `-H` - request header line
+* `-X` - method (e.g. POST)
+* `-d` - POST data
 * `--cookie` (`-b`) - either `key=value` or filename
 * `--noproxy host1,...`
 
