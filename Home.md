@@ -73,3 +73,7 @@ Definitely use single quotes. *Basic* (BRE) expressions by default.
 ## Spring MVC ##
 
 To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsAdapter`.
+
+## System Monitoring ##
+
+Use `sar`.
