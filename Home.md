@@ -77,3 +77,7 @@ To 'globally' synchronise web requests on the HTTP session, use `RequestMappingH
 ## System Monitoring ##
 
 Use `sar`.
+
+## Thymeleaf ##
+
+Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `status.index` and `status.size`.
