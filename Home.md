@@ -49,6 +49,20 @@ setsebool -P httpd_setrlimit 1
 * `-e` is file extension to watch for and is *required* (at least in 1.14.11 on Ubuntu) for it to work
 * `-x` is command to execute on fs change
 
+## sed / grep  ##
+
+Definitely use single quotes. *Basic* (BRE) expressions by default.
+
+* `(`, `{`; (not technically POSIX BRE) `?`, `+` *need to be escaped*
+* `.`, `*`, `[` *don't*
+
+*Extended* (ERE) expressions are saner:
+
+* `grep -E`
+* `sed -r`
+* character classes like `\s`
+* don't escape `(`, `{`, `?`, `+` any more
+
 ## Spring Boot Actuator ##
 
 * `GET /loggers/me.hdpe.logger` - `{"configuredLevel":null,"effectiveLevel":"INFO"}`
