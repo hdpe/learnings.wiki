@@ -2,6 +2,10 @@ Welcome to the learnings wiki!
 
 # learnings
 
+## Boolean Logic ##
+
+XNOR = equality on booleans :)
+
 ## curl ##
 
 Options you actually use:
