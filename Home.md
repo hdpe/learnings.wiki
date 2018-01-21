@@ -78,10 +78,12 @@ Definitely use single quotes. *Basic* (BRE) expressions by default.
 
 To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsAdapter`.
 
-## System Monitoring ##
-
-Use `sar`.
-
 ## Thymeleaf ##
 
 Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `status.index` and `status.size`.
+
+## UNIX Utilities ##
+
+* `lscpu` / `free`
+* `sar` - system monitoring
+* `shutdown -h now` / `shutdown -r now` (halt / restart)
