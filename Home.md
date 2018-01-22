@@ -85,5 +85,7 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 ## UNIX Utilities ##
 
 * `lscpu` / `free`
+* `rsync`
+   * a trailing slash on src *prevents* creating the directory named with that last path component on dest (unless src is `.`)
 * `sar` - system monitoring
 * `shutdown -h now` / `shutdown -r now` (halt / restart)
