@@ -20,6 +20,25 @@ Options you actually use:
 * `--cookie` (`-b`) - either `key=value` or filename
 * `--noproxy host1,...`
 
+## fail2ban ##
+
+### Unban IP ###
+
+Get rules:
+
+`iptables -L -n`
+
+* `-L` - list
+* `-n` - IPs, not DNS names
+
+Get jails:
+
+`fail2ban-client status`
+
+Unban:
+
+`fail2ban-client set <JAIL NAME> unbanip <IP>`
+
 ## HTML ##
 
 Scripts with `defer` are executed in document order.
