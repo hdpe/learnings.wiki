@@ -26,18 +26,22 @@ Options you actually use:
 
 Get rules:
 
-`iptables -L -n`
+`$ iptables -L -n`
 
 * `-L` - list
 * `-n` - IPs, not DNS names
 
 Get jails:
 
-`fail2ban-client status`
+`$ fail2ban-client status`
 
 Unban:
 
-`fail2ban-client set <JAIL NAME> unbanip <IP>`
+`$ fail2ban-client set <JAIL NAME> unbanip <IP>`
+
+Ignore IP:
+
+`$ fail2ban-client set <JAIL NAME> addignoreip <IP>`
 
 ## HTML ##
 
