@@ -107,6 +107,13 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 
 ## UNIX Utilities ##
 
+### Distribution version files ###
+
+* `/etc/lsb-release` - Ubuntu
+* `/etc/debian_version`?
+
+### Misc ###
+
 * `lscpu` / `free`
 * `rsync`
    * a trailing slash on src *prevents* creating the directory named with that last path component on dest (unless src is `.`)
