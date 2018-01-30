@@ -60,6 +60,13 @@ Ignore IP:
 
 Scripts with `defer` are executed in document order.
 
+## MySQL ##
+
+Date funcs:
+
+* `FROM_UNIXTIME(timestamp)` - date from UNIX timestamp
+* `DATE_FORMAT(date, '%d/%m/%Y)`
+
 ## nginx Optimisation
 
 Max concurrent requests is a function of `worker_connections` - a connection is required for e.g. each client, and each connection with proxied server.
