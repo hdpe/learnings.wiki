@@ -2,6 +2,13 @@ Welcome to the learnings wiki!
 
 # learnings
 
+## AWS CLI ##
+
+```
+$ aws ec2 describe-instances --filters "Name=tag:Name,Values=blah"
+$ aws ec2 start-instances --instance-ids i-0a032e...
+```
+
 ## Boolean Logic ##
 
 XNOR = equality on booleans :)
