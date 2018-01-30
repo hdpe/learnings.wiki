@@ -20,6 +20,12 @@ Options you actually use:
 * `--cookie` (`-b`) - either `key=value` or filename
 * `--noproxy host1,...`
 
+## Docker ##
+
+Rm dangling images:
+
+`$ docker images -q -f dangling=true | xargs docker rmi`
+
 ## fail2ban ##
 
 ### Unban IP ###
