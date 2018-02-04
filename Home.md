@@ -8,6 +8,46 @@ Welcome to the learnings wiki!
 $ aws ec2 describe-instances --filters "Name=tag:Name,Values=blah"
 $ aws ec2 start-instances --instance-ids i-0a032e...
 ```
+## BASH
+
+Return value of previous command: `$?` (e.g. `if [ $? -eq 0 ]; then...`) - though usually can just test command directly to implicitly test return value.
+
+### Conditionals
+
+`-z` *z*ero-length string
+`-n` *n*on-zero-length string
+
+### Heredocs
+
+```
+<<EOF
+blah
+EOF
+```
+
+Quote limit string (`<<'EOF'`) to prevent requiring escaping in the doc.
+
+`<<<` is for "here strings" e.g. 
+
+### Parameter Expansions
+
+`:` is no-op command - good for evaluating parameter expansions with side effects:
+
+* `${VAR:?}` - display error if unset
+* `${VAR:=blah}` - assign default value
+
+### `read`
+
+Always use `read -r` (don't allow \ to escape chars in input).
+
+* `read x <<< $(echo x) ("here string")
+* `read y < <(echo y) ("process substitution")
+
+### Bashisms
+
+* Arrays
+* Useful `read` params like `-d`
+* Here strings (`<<<`)
 
 ## Boolean Logic ##
 
@@ -59,6 +99,12 @@ Ignore IP:
 ## HTML ##
 
 Scripts with `defer` are executed in document order.
+
+## jq
+
+* Paths start with `.`
+* `.prop[]` - all items in array
+* `// empty` - "alternative operator" - for defaults; here null (or false) to empty, which may be more appropriate for scripting
 
 ## MySQL ##
 
@@ -134,8 +180,18 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 
 ### Misc ###
 
+
+
+* `host -a hdpe.me` - DNS record lookup - `-a` = any - (for exact DNS hostname - so won't find www. or dmarc/dkim TXT records this way...)
+* `less -r` (= `--raw-control-chars` -- colour!), `-X` (don't clear screen after exit)
 * `lscpu` / `free`
+* `nc -n` - no DNS lookups, `-z` - test connection without send
 * `rsync`
    * a trailing slash on src *prevents* creating the directory named with that last path component on dest (unless src is `.`)
 * `sar` - system monitoring
 * `shutdown -h now` / `shutdown -r now` (halt / restart)
+
+## vi
+
+* `"+y` - selection to OS X clipboard
+* `%s/blah/blah/gc` - `%` is *range*
