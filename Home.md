@@ -10,8 +10,8 @@ Return value of previous command: `$?` (e.g. `if [ $? -eq 0 ]; then...`) - thoug
 
 ### Conditionals
 
-`-z` *z*ero-length string
-`-n` *n*on-zero-length string
+* `-z` *z*ero-length string
+* `-n` *n*on-zero-length string
 
 ### Heredocs
 
