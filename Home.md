@@ -177,8 +177,6 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 
 ### Misc ###
 
-
-
 * `host -a hdpe.me` - DNS record lookup - `-a` = any - (for exact DNS hostname - so won't find www. or dmarc/dkim TXT records this way...)
 * `less -r` (= `--raw-control-chars` -- colour!), `-X` (don't clear screen after exit)
 * `lscpu` / `free`
@@ -187,6 +185,12 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
    * a trailing slash on src *prevents* creating the directory named with that last path component on dest (unless src is `.`)
 * `sar` - system monitoring
 * `shutdown -h now` / `shutdown -r now` (halt / restart)
+
+### Package Managers
+
+#### yum
+
+* `yum list installed BlahPackage`
 
 ## vi
 
