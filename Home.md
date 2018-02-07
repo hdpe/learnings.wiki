@@ -173,6 +173,7 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 
 * `/etc/lsb-release` - Ubuntu
 * `/etc/debian_version`?
+* `/etc/redhat-release`
 
 ### Misc ###
 
