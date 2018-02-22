@@ -25,6 +25,10 @@ Quote limit string (`<<'EOF'`) to prevent requiring escaping in the doc.
 
 `<<<` is for "here strings" e.g. 
 
+### History
+
+`HISTCONTROL=ignoreboth` (= `ignorespace` & `ignoredups`) - weirdly not default in OS X
+
 ### Parameter Expansions
 
 `:` is no-op command - good for evaluating parameter expansions with side effects:
