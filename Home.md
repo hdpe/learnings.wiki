@@ -113,6 +113,8 @@ Date funcs:
 * `FROM_UNIXTIME(timestamp)` - date from UNIX timestamp
 * `DATE_FORMAT(date, '%d/%m/%Y)`
 
+Password env var: `MYSQL_PWD` -- don't specify `-p` -- not recommended obvs, but useful on occasion.
+
 ## nginx Optimisation
 
 Max concurrent requests is a function of `worker_connections` - a connection is required for e.g. each client, and each connection with proxied server.
