@@ -196,3 +196,7 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 
 * `"+y` - selection to OS X clipboard
 * `%s/blah/blah/gc` - `%` is *range*
+
+~/.vimrc settings by file type:
+
+* `autocmd Filetype yaml setlocal ts=2 sw=2 expandtab`
