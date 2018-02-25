@@ -73,6 +73,10 @@ Rm dangling images:
 
 `$ docker images -q -f dangling=true | xargs docker rmi`
 
+### Dockerfile ###
+
+* `COPY` copies the *contents* of any src directories - not the directory itself...
+
 ## fail2ban ##
 
 ### Unban IP ###
