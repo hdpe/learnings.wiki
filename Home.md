@@ -100,6 +100,12 @@ Ignore IP:
 
 `$ fail2ban-client set <JAIL NAME> addignoreip <IP>`
 
+## Git ##
+
+Search whole repo history:
+
+`git grep <regexp> $(git rev-list --all)`
+
 ## HTML ##
 
 Scripts with `defer` are executed in document order.
