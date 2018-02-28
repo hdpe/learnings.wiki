@@ -3,7 +3,7 @@
 ```
 $ aws ec2 describe-instances --filters "Name=tag:Name,Values=blah"
 $ aws ec2 start-instances --instance-ids i-0a032e...
-$ aws ec2 describe-instances --filter "Name=tag:Name,Values=hdpe QA" \
+$ aws ec2 describe-instances --filter "Name=tag:Name,Values=blah" \
   --query 'Reservations[0].Instances[0].InstanceId' \
   --output text | xargs aws ec2 stop-instances --instance-ids
 ```
