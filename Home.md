@@ -80,6 +80,11 @@ Rm dangling images:
 
 * `COPY` copies the *contents* of any src directories - not the directory itself...
 
+### CLI ###
+
+* `ps` filters (`--filter`):
+   * `ancestor=xxx` - image, image:tag...
+
 ## fail2ban ##
 
 ### Unban IP ###
