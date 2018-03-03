@@ -187,6 +187,14 @@ Definitely use single quotes. *Basic* (BRE) expressions by default.
 
 To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsAdapter`.
 
+## systemd ##
+
+Purge excessive `/var/log/journal`, e.g.:
+
+```
+$ journalctl --vacuum-size=50M
+```
+
 ## Thymeleaf ##
 
 Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `status.index` and `status.size`.
