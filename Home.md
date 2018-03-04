@@ -129,7 +129,7 @@ Scripts with `defer` are executed in document order.
 
 ## Markdown ##
 
-GitHub: Linguist determines [https://github.com/github/linguist/blob/master/lib/linguist/languages.yml](available languages) for code blocks:
+GitHub: Linguist determines [available languages](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml) for code blocks:
 
 * `ini` is good for `.properties`
 
