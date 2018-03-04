@@ -131,7 +131,9 @@ Date funcs:
 * `FROM_UNIXTIME(timestamp)` - date from UNIX timestamp
 * `DATE_FORMAT(date, '%d/%m/%Y)`
 
-Password env var: `MYSQL_PWD` -- don't specify `-p` -- not recommended obvs, but useful on occasion.
+Need to omit whitespace after `-p` if used -- presumably otherwise the password is assumed to be the db name...
+
+Password env var: `MYSQL_PWD` -- don't specify `-p` -- also not recommended obvs, but useful on occasion.
 
 ## nginx Optimisation
 
