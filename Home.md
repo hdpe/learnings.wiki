@@ -7,6 +7,9 @@ $ aws ec2 describe-instances --filter "Name=tag:Name,Values=blah" \
   --query 'Reservations[0].Instances[0].InstanceId' \
   --output text | xargs aws ec2 stop-instances --instance-ids
 ```
+
+Query paths have no leading `.` unlike jq.
+
 ## BASH
 
 Return value of previous command: `$?` (e.g. `if [ $? -eq 0 ]; then...`) - though usually can just test command directly to implicitly test return value.
@@ -123,6 +126,12 @@ Scripts with `defer` are executed in document order.
 * Paths start with `.`
 * `.prop[]` - all items in array
 * `// empty` - "alternative operator" - for defaults; here null (or false) to empty, which may be more appropriate for scripting
+
+## Markdown ##
+
+GitHub: Linguist determines [https://github.com/github/linguist/blob/master/lib/linguist/languages.yml](available languages) for code blocks:
+
+* `ini` is good for `.properties`
 
 ## MySQL ##
 
