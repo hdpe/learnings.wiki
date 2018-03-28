@@ -125,6 +125,7 @@ Scripts with `defer` are executed in document order.
 
 * Paths start with `.`
 * `.prop[]` - all items in array
+* `.prop | length` - length of array (or str, or obj...)
 * `// empty` - "alternative operator" - for defaults; here null (or false) to empty, which may be more appropriate for scripting
 
 ## Markdown ##
