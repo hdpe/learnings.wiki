@@ -1,6 +1,6 @@
 ## AWS CLI ##
 
-```
+```sh
 $ aws ec2 describe-instances --filters "Name=tag:Name,Values=blah"
 $ aws ec2 start-instances --instance-ids i-0a032e...
 $ aws ec2 describe-instances --filter "Name=tag:Name,Values=blah" \
@@ -21,13 +21,30 @@ Return value of previous command: `$?` (e.g. `if [ $? -eq 0 ]; then...`) - thoug
 
 ### Heredocs
 
-```
+```sh
 <<EOF
 blah
 EOF
 ```
 
-Quote limit string (`<<'EOF'`) to prevent requiring escaping in the doc.
+Generally better to quote limit string (`<<'EOF'`) to prevent requiring escaping in the doc.
+
+Note this is a redirection of stdin, *not* an equivalent of a quoted string, i.e:
+
+```sh
+ssh host.com sh <<'EOF'
+uname -a
+EOF
+```
+
+**NOT**
+
+```sh
+ssh host.com <<'EOF' # ffs
+uname -a             # don't
+EOF                  # do
+                     # this
+```
 
 `<<<` is for "here strings" e.g. 
 
@@ -225,6 +242,7 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 * `less -r` (= `--raw-control-chars` -- colour!), `-X` (don't clear screen after exit)
 * `lscpu` / `free`
 * `nc -n` - no DNS lookups, `-z` - test connection without send
+* `paste -sd ','` - join lines
 * `rsync`
    * a trailing slash on src *prevents* creating the directory named with that last path component on dest (unless src is `.`)
 * `sar` - system monitoring
