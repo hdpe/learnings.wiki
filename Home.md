@@ -48,6 +48,12 @@ EOF                  # do
 
 `<<<` is for "here strings" e.g. 
 
+```sh
+read var1 var2 <<< 'value1 value2'
+```
+
+- couldn't do this with echo and a pipe, as the `read` would then take place in a subshell.
+
 ### History
 
 `HISTCONTROL=ignoreboth` (= `ignorespace` & `ignoredups`) - weirdly not default in OS X
