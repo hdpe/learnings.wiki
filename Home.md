@@ -19,6 +19,10 @@ Return value of previous command: `$?` (e.g. `if [ $? -eq 0 ]; then...`) - thoug
 * `-z` *z*ero-length string
 * `-n` *n*on-zero-length string
 
+### Functions
+
+Seem to return status of last command or function.
+
 ### Heredocs
 
 ```sh
@@ -88,6 +92,9 @@ Options you actually use:
 
 * `-s`
 * `-v`
+* `-f` - fail - return non-zero exit code on non-2** response status
+* `-k` - tolerate non-trusted certs
+* `-g` - turn off weird globbing
 * `-i` - output response headers
 * `-I` - HEAD
 * `-H` - request header line
