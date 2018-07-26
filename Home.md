@@ -271,6 +271,7 @@ Loop iteration status: `th:each="task, status : ${foo.tasks}"`; can then get `st
 
 * `"+y` - selection to OS X clipboard
 * `%s/blah/blah/gc` - `%` is *range*
+** search `\r` for newlines
 * `g/^$/d` - do `d` for lines matching
 
 ~/.vimrc settings
