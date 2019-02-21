@@ -229,6 +229,15 @@ Definitely use single quotes. *Basic* (BRE) expressions by default.
 
 To 'globally' synchronise web requests on the HTTP session, use `RequestMappingHandlerAdapter.synchronizeOnSession` - available in Spring Boot via a `WebMvcRegistrationsAdapter`.
 
+## SSH ##
+
+Jump proxying:
+
+```
+Host hostname
+  ProxyJump jumphost
+```
+
 ## systemd ##
 
 Purge excessive `/var/log/journal`, e.g.:
